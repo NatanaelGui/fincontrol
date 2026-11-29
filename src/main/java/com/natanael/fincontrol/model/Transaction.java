@@ -4,13 +4,14 @@ import java.math.BigDecimal;
 import java.time.LocalDate;
 import java.util.UUID;
 
+import com.natanael.fincontrol.model.enums.TypeTransaction;
 
 public class Transaction {
     private UUID id;
     private String description;
     private BigDecimal value;
-    // private TypeTransaction; implementar Enum: Receita, Despesa
-    private String Category;
+    private TypeTransaction typeTransaction;
+    private String category;
     private LocalDate data;
 
     public UUID getId() {
@@ -37,12 +38,20 @@ public class Transaction {
         this.value = value;
     }
 
+    public TypeTransaction getTypeTransaction() {
+        return typeTransaction;
+    }
+
+    public void setTypeTransaction(TypeTransaction typeTransaction) {
+        this.typeTransaction = typeTransaction;
+    }
+
     public String getCategory() {
-        return Category;
+        return category;
     }
 
     public void setCategory(String category) {
-        Category = category;
+        this.category = category;
     }
 
     public LocalDate getData() {
